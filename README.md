@@ -1,4 +1,4 @@
-<!-- PROFILE HEADER -->
+``<!-- PROFILE HEADER -->
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Nikhil+Pratap;Aspiring+AI+Engineer" />
@@ -166,5 +166,10 @@
 
 </div>
 
+---
 
-this my read me code now tell me what is problem and why this not show
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%">
+</p>
